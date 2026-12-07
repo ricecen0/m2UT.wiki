@@ -1,4 +1,10 @@
 <p align="center">
   <img src="https://lh3.googleusercontent.com/d/1u8tdcmQkKKHw74e1VIBRdWfIvEK9ZWro" alt="m2UT screenshot" width="20%">
 </p>
-<h1><p align="center"><b>Welcome to m2UT guidebook :D</b></p></h1>
+<h1><p align="center"><b>Welcome to m2UT guidebook :D</b></p>
+<p align="center">
+  <a href="https://github.com/ricecen0/m2UT/wiki/Installing-FFmpeg">
+    <b>Installing FFmpeg</b>
+  </a>
+</p>
+</h1>
